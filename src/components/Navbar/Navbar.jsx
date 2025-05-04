@@ -5,34 +5,74 @@ import logo from "../../assets/logo.png";
 const Navbar = () => {
 
     const links = <>
-        <li><NavLink to = '/'>Home</NavLink></li>
-        <li><NavLink to = '/bills'>Bills</NavLink></li>
-        <li><NavLink to = '/profile'>Profile</NavLink></li>
+        <li className="text-xl font-medium ">
+            <NavLink
+                className={({ isActive }) =>
+                    isActive ? "text-error underline" : ""
+                }
+                to='/'>
+                Home
+            </NavLink>
+        </li>
+
+        <li className="text-xl font-medium ">
+            <NavLink
+                className={({ isActive }) =>
+                    isActive ? "text-error underline" : ""
+                }
+                to='/bills'>
+                Bills
+            </NavLink>
+        </li>
+
+        <li className="text-xl font-medium ">
+            <NavLink
+                className={({ isActive }) =>
+                    isActive ? "text-error underline" : ""
+                }
+                to='/profile'>
+                Profile
+            </NavLink>
+        </li>
     </>
 
     return (
-        <div className="navbar bg-base-100 ">
-            <div className="navbar-start">
-                <div className="dropdown">
-                    <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
-                        <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
-                    </div>
-                    <ul
-                        tabIndex={0}
-                        className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <div className='shadow base-font'>
+            <div className="navbar max-w-6/7 mx-auto py-4">
+                <div className="navbar-start">
+                    <div className="dropdown">
+                        <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+                        </div>
+                        <ul
+                            tabIndex={0}
+                            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
                             {links}
+                        </ul>
+                    </div>
+                    <img className='w-1/10' src={logo} alt="" />
+                    <h3 className='text-primary text-4xl font-medium ml-2'>Bill<span className='text-warning'> Ease</span></h3>
+                </div>
+                <div className="navbar-center hidden lg:flex">
+                    <ul className="flex gap-7">
+                        {links}
                     </ul>
                 </div>
-                <img className='w-1/12' src={logo} alt="" />
-            </div>
-            <div className="navbar-center hidden lg:flex">
-                <ul className="menu menu-horizontal px-1">
-                    {links}
-                </ul>
-            </div>
-            <div className="navbar-end">
-                <button><Link to = '/login'>Login</Link></button>
-                <button><Link to = "/register">Register</Link></button>
+                <div className="navbar-end space-x-6">
+                    <button
+                        className='btn btn-info text-white text-lg rounded-2xl px-6 py-6'>
+                        <Link to="/register">
+                            Register
+                        </Link>
+                    </button>
+
+                    <button
+                        className='btn btn-info text-white text-lg rounded-2xl px-6 py-6'>
+                        <Link to='/login'>
+                            Login
+                        </Link>
+                    </button>
+                </div>
             </div>
         </div>
     );
