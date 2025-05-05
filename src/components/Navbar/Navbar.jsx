@@ -37,8 +37,8 @@ const Navbar = () => {
     </>
 
     return (
-        <div className='shadow base-font'>
-            <div className="navbar max-w-6/7 mx-auto py-4">
+        <div className='shadow base-font fixed left-0 right-0 bg-base-100 top-0 z-50'>
+            <div className="navbar md:max-w-11/12 mx-auto py-4">
                 <div className="navbar-start">
                     <div className="dropdown">
                         <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -46,28 +46,28 @@ const Navbar = () => {
                         </div>
                         <ul
                             tabIndex={0}
-                            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-30 p-2 shadow">
                             {links}
                         </ul>
                     </div>
-                    <img className='w-1/10' src={logo} alt="" />
-                    <h3 className='text-primary text-4xl font-medium ml-2'>Bill<span className='text-warning'> Ease</span></h3>
+                    <img className='w-2/10 sm:w-1/10' src={logo} alt="" />
+                    <h3 className='hidden sm:block sm:text-primary sm:text-xl md:text-2xl lg:text-4xl font-medium sm:ml-2'>Bill<span className='text-warning'> Ease</span></h3>
                 </div>
                 <div className="navbar-center hidden lg:flex">
                     <ul className="flex gap-7">
                         {links}
                     </ul>
                 </div>
-                <div className="navbar-end space-x-6">
+                <div className="navbar-end space-x-2 lg:space-x-6">
                     <button
-                        className='btn btn-info text-white text-lg rounded-2xl px-6 py-6'>
+                        className='btn btn-info text-white text-sm lg:text-lg rounded-2xl lg:px-6 lg:py-6'>
                         <Link to="/register">
                             Register
                         </Link>
                     </button>
 
                     <button
-                        className='btn btn-info text-white text-lg rounded-2xl px-6 py-6'>
+                        className='btn btn-info text-white text-sm lg:text-lg rounded-2xl lg:px-6 lg:py-6'>
                         <Link to='/login'>
                             Login
                         </Link>

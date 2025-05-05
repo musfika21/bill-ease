@@ -3,10 +3,10 @@ import { Link } from 'react-router';
 
 const Login = () => {
     return (
-        <div className='bg-gradient-to-r from-[#4783EC] via-[#E99599] to-[#FCBA5D] flex justify-center py-10 base-font'>
-            <div className="card bg-white/10 max-w-lg shrink-0 shadow-2xl p-6">
+        <div className='bg-gradient-to-r from-[#4783EC] via-[#E99599] to-[#FCBA5D] flex justify-center py-5 lg:py-10 base-font'>
+            <div className="card bg-white/10 max-w-lg shrink-0 shadow-2xl lg:p-6">
                 <div className="card-body">
-                    <h1 className="text-4xl font-bold mb-10  text-center">Login here!</h1>
+                    <h1 className="text-lg md:text-2xl lg:text-4xl font-bold lg:mb-10  text-center">Login here!</h1>
                     <form>
                         
                         <label className="font-medium">Your Email:</label>
