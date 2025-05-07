@@ -45,7 +45,7 @@ const SimpleSlider = () => {
   };
 
   return (
-    <div className="relative max-w-full lg:max-w-8xl mt-22 mx-auto overflow-hidden shadow-lg">
+    <div className="relative max-w-full lg:max-w-8xl mt-23 mx-auto overflow-hidden shadow-lg">
       {/* Custom Arrow Navigation */}
       <Slider {...settings}>
         {images.map((src, index) => (
