@@ -42,11 +42,11 @@ const Navbar = () => {
     </>
 
     const handleSignOut = () => {
-         Swal.fire({
-                    title: "Logout Successful",
-                    icon: "success",
-                    draggable: true,
-                  });
+        Swal.fire({
+            title: "Logout Successful",
+            icon: "success",
+            draggable: true,
+        });
         logOut();
     }
 
@@ -75,21 +75,30 @@ const Navbar = () => {
                 <div className="navbar-end space-x-2 lg:space-x-6">
                     {
                         user ? <>
-                            <div>
+                            {/* <Link to='/profile'>
                                 {
                                     user.photoURL ? <img className='w-10 h-10 sm:w-12 sm:h-12 md:w-15 md:h-15 rounded-full' src={user.photoURL} /> : <IoPersonCircleOutline className='w-10 h-10 sm:w-12 sm:h-12 md:w-15 md:h-15' /> 
                                 }
-                                {/* 
-                            */}
+                            </Link> */}
+                            <div className="dropdown dropdown-end">
+                                <div tabIndex={0} role="button" className="avatar cursor-pointer">
+                                    <div className="w-10 rounded-full">
+                                        <img className='w-10 h-10 sm:w-12 sm:h-12 md:w-15 md:h-15 rounded-full' src={user.photoURL} /> : <IoPersonCircleOutline className='w-10 h-10 sm:w-12 sm:h-12 md:w-15 md:h-15' />
+                                    </div>
+                                </div>
+                                <ul
+                                    tabIndex={0}
+                                    className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                                    <Link to='/profile'>Profile</Link>
+                                    <li className='my-2'>Current balance: 10000 BDT</li>
+                                    <button
+                                        onClick={handleSignOut}
+                                        className='btn btn-info text-white text-sm'>
+                                        Sign Out
+                                    </button>
+                                </ul>
                             </div>
-                            <button
-                                onClick={handleSignOut}
-                                className='btn btn-info text-white text-sm lg:text-lg rounded-2xl lg:px-6 lg:py-6'>
-                                Sign Out
-                            </button>
-                        </>
-                            :
-                            <>
+                        </> : <>
                                 <button
                                     className='btn btn-info text-white text-sm lg:text-lg rounded-2xl lg:px-6 lg:py-6'>
                                     <Link to="/register">
@@ -108,7 +117,7 @@ const Navbar = () => {
 
                 </div>
             </div>
-        </div>
+        </div >
     );
 };
 
