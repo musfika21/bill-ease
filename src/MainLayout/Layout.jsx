@@ -18,10 +18,3 @@ const Layout = () => {
 };
 
 export default Layout;
-
-
-{/* <div className='min-h-[calc(100vh-350px)] bg-[#1e1e1e15]'>
-                <div className='max-w-11/12 mx-auto px-8 md:px-12 lg:px-16 xl:px-24'>
-                    <Outlet className=''></Outlet>
-                </div>
-            </div> */}

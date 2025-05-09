@@ -1,0 +1,194 @@
+[
+	{
+		"id": 1,
+		"bill_type": "electricity",
+		"icon": "https://i.ibb.co.com/tnDPv4s/unnamed.png",
+		"organization": "DESCO",
+		"amount": 1890,
+		"date": "2025-03-22"
+	},
+	{
+		"id": 2,
+		"bill_type": "gas",
+		"icon": "https://i.ibb.co.com/HT8qNHLX/images-1.jpg",
+		"organization": "Tista",
+		"amount": 1488,
+		"date": "2025-03-28"
+	},
+	{
+		"id": 3,
+		"bill_type": "internet",
+		"icon": "https://i.ibb.co.com/CKSCgsCK/images-2.jpg",
+		"organization": "Spectrum",
+		"amount": 4500,
+		"date": "2025-04-05"
+	},
+	{
+		"id": 4,
+		"bill_type": "water",
+		"icon": "https://i.ibb.co.com/r2PdTTj5/download-6.jpg",
+		"organization": "WASA",
+		"amount": 1200,
+		"date": "2025-04-10"
+	},
+	{
+		"id": 5,
+		"bill_type": "credit card",
+		"icon": "https://i.ibb.co.com/YT8gmMP3/images-3.jpg",
+		"organization": "Visa",
+		"amount": 7500,
+		"date": "2025-04-15"
+	},
+	{
+		"id": 6,
+		"bill_type": "tuition",
+		"icon": "https://i.ibb.co.com/zhDcc4LJ/images.png",
+		"organization": "City College",
+		"amount": 25000,
+		"date": "2025-05-01"
+	},
+	{
+		"id": 7,
+		"bill_type": "electricity",
+		"icon": "https://i.ibb.co.com/DPsyWHyH/unnamed.png",
+		"organization": "NESCO",
+		"amount": 2100,
+		"date": "2025-05-12"
+	},
+	{
+		"id": 8,
+		"bill_type": "gas",
+		"icon": "https://i.ibb.co.com/zWczgtWD/images-1.jpg",
+		"organization": "Bakhrabad Gas",
+		"amount": 1650,
+		"date": "2025-05-18"
+	},
+	{
+		"id": 9,
+		"bill_type": "internet",
+		"icon": "https://i.ibb.co.com/pj3D0KLZ/images-2.jpg",
+		"organization": "Comcast",
+		"amount": 3800,
+		"date": "2025-05-25"
+	},
+	{
+		"id": 10,
+		"bill_type": "water",
+		"icon": "https://i.ibb.co.com/r2PdTTj5/download-6.jpg",
+		"organization": "Dhaka WASA",
+		"amount": 900,
+		"date": "2025-06-02"
+	},
+	{
+		"id": 11,
+		"bill_type": "credit card",
+		"icon": "https://i.ibb.co.com/Kj5Ff0RQ/MClogo-c823e495c5cf455c89ddfb0e17fc7978.jpg",
+		"organization": "Mastercard",
+		"amount": 8200,
+		"date": "2025-06-10"
+	},
+	{
+		"id": 12,
+		"bill_type": "tuition",
+		"icon": "https://i.ibb.co.com/N6wFX9Pq/state-university-of-bangladesh-logo.jpg",
+		"organization": "State University",
+		"amount": 30000,
+		"date": "2025-06-15"
+	},
+	{
+		"id": 13,
+		"bill_type": "electricity",
+		"icon": "https://i.ibb.co.com/N6PKhx1S/images-1.jpg",
+		"organization": "WAPDA",
+		"amount": 1750,
+		"date": "2025-06-22"
+	},
+	{
+		"id": 14,
+		"bill_type": "gas",
+		"icon": "https://i.ibb.co.com/0RKgVnmG/images.png",
+		"organization": "Karnaphuli Gas",
+		"amount": 1300,
+		"date": "2025-07-01"
+	},
+	{
+		"id": 15,
+		"bill_type": "internet",
+		"icon": "https://i.ibb.co.com/bjkmrnK1/2905559-hero-attg-seal-mbl-retina.webp",
+		"organization": "AT&T",
+		"amount": 4200,
+		"date": "2025-07-08"
+	},
+	{
+		"id": 16,
+		"bill_type": "water",
+		"icon": "https://i.ibb.co.com/fY19JM7P/1636169090.jpg",
+		"organization": "Chittagong WASA",
+		"amount": 1100,
+		"date": "2025-07-15"
+	},
+	{
+		"id": 17,
+		"bill_type": "credit card",
+		"icon": "https://i.ibb.co.com/LzD6M72d/Gold-Card.jpg",
+		"organization": "American Express",
+		"amount": 9500,
+		"date": "2025-07-20"
+	},
+	{
+		"id": 18,
+		"bill_type": "tuition",
+		"icon": "https://i.ibb.co.com/ymyfmDGL/images-1.png",
+		"organization": "Private Academy",
+		"amount": 18000,
+		"date": "2025-08-01"
+	},
+	{
+		"id": 19,
+		"bill_type": "electricity",
+		"icon": "https://i.ibb.co.com/4nfmT1bQ/images-2.png",
+		"organization": "PDB",
+		"amount": 2000,
+		"date": "2025-08-10"
+	},
+	{
+		"id": 20,
+		"bill_type": "gas",
+		"icon": "https://i.ibb.co.com/Wpzx9sSH/unnamed.jpg",
+		"organization": "Jalalabad Gas",
+		"amount": 1400,
+		"date": "2025-08-15"
+	},
+	{
+		"id": 21,
+		"bill_type": "internet",
+		"icon": "https://i.ibb.co.com/p60b4RVC/4e7f53a1-4bf1-4787-85f6-9d3450b930f0.webp",
+		"organization": "Verizon",
+		"amount": 3900,
+		"date": "2025-08-22"
+	},
+	{
+		"id": 22,
+		"bill_type": "water",
+		"icon": "https://i.ibb.co.com/fY19JM7P/1636169090.jpg",
+		"organization": "Sylhet WASA",
+		"amount": 1000,
+		"date": "2025-08-28"
+	},
+	{
+		"id": 23,
+		"bill_type": "credit card",
+		"icon": "https://i.ibb.co.com/qFVrHnB9/unnamed.png",
+		"organization": "Discover",
+		"amount": 6700,
+		"date": "2025-09-05"
+	},
+	{
+		"id": 24,
+		"bill_type": "tuition",
+		"icon": "https://i.ibb.co.com/bgxqL1T1/techglobal.webp",
+		"organization": "Tech Institute",
+		"amount": 22000,
+		"date": "2025-09-10"
+	}
+]

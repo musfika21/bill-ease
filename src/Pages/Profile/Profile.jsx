@@ -8,7 +8,7 @@ import { toast } from 'react-toastify';
 import { IoPersonCircleOutline } from 'react-icons/io5';
 
 const Profile = () => {
-    const { user, loading } = useContext(AuthContext);
+    const { user } = useContext(AuthContext);
     const [name, setName] = useState(user?.displayName || '');
     const [photo, setPhoto] = useState(user?.photoURL || '');
 

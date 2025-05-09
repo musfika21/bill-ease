@@ -51,7 +51,7 @@ const Navbar = () => {
     }
 
     return (
-        <div className='shadow base-font fixed left-0 right-0 bg-base-100 top-0 z-50'>
+        <div className='shadow base-font fixed left-0 right-0 bg-base-200 top-0 z-50'>
             <div className="navbar md:max-w-11/12 mx-auto py-4">
                 <div className="navbar-start">
                     <div className="dropdown">
