@@ -4,6 +4,7 @@ import Organization from '../../components/Organization/Organization';
 import Services from '../../components/billServices/Services';
 import HomeBanner from '../../components/HomeBanner/HomeBanner';
 import Reviews from '../../components/Reviews/Reviews';
+import History from '../../components/History/History';
 
 const Home = () => {
     return (
@@ -13,6 +14,7 @@ const Home = () => {
             <HomeBanner/>
             <Services/>
             <Reviews/>
+            <History/>
         </div>
     );
 };
