@@ -94,7 +94,7 @@ const Login = () => {
 
             {errorMessage && <p className="text-red-500">{errorMessage}</p>}
 
-            <button type="submit" className="btn btn-info text-white mt-4 ">
+            <button type="submit" className="btn btn-info w-full text-white mt-4 ">
               Login
             </button>
           </form>

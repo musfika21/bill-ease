@@ -75,11 +75,6 @@ const Navbar = () => {
                 <div className="navbar-end space-x-2 lg:space-x-6">
                     {
                         user ? <>
-                            {/* <Link to='/profile'>
-                                {
-                                    user.photoURL ? <img className='w-10 h-10 sm:w-12 sm:h-12 md:w-15 md:h-15 rounded-full' src={user.photoURL} /> : <IoPersonCircleOutline className='w-10 h-10 sm:w-12 sm:h-12 md:w-15 md:h-15' /> 
-                                }
-                            </Link> */}
                             <div className="dropdown dropdown-end">
                                 <div tabIndex={0} role="button" className="avatar cursor-pointer">
                                     <div className="w-10 rounded-full">

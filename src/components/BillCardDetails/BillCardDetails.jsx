@@ -28,6 +28,11 @@ const BillCardDetails = () => {
             <PayCard
                 bill = {bill}
             />
+            <div className='flex justify-center mt-10'>
+                <Link to='/bills'>
+                    <button className='btn btn-primary'>Go Back</button>
+                </Link>
+            </div>
         </div>
     );
 };
