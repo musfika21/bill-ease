@@ -2,12 +2,12 @@ import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAEqCE3FVQAZFUYUTb4SVj4BAV0rnurWx0",
-  authDomain: "bill-ease-f68eb.firebaseapp.com",
-  projectId: "bill-ease-f68eb",
-  storageBucket: "bill-ease-f68eb.firebasestorage.app",
-  messagingSenderId: "1074270698302",
-  appId: "1:1074270698302:web:80af506911a24090724a6f"
+  apiKey: import.meta.env.VITE_apiKey,
+  authDomain: import.meta.env.VITE_authDomain,
+  projectId: import.meta.env.VITE_projectId,
+  storageBucket: import.meta.env.VITE_storageBucket,
+  messagingSenderId: import.meta.env.VITE_messagingSenderId,
+  appId: import.meta.env.VITE_appId,
 };
 
 const app = initializeApp(firebaseConfig);

@@ -9,6 +9,7 @@ const AuthProvider = ({children}) => {
 
     const [ user, setUser ] = useState(null);
     const [ loading, setLoading ] = useState(true);
+    const [ currentBalance, setCurrentBalance ] = useState(10000);
 
     // create user
     const createUser = (email, password) =>{
@@ -56,6 +57,8 @@ const AuthProvider = ({children}) => {
         createUser,
         signInUSer,
         googleSignIn,
+        currentBalance,
+        setCurrentBalance,
         resetPassword,
         logOut
     }

@@ -6,8 +6,8 @@ import Profile from "../Pages/Profile/Profile";
 import Login from "../Pages/Login/Login";
 import Register from "../Pages/Register/Register";
 import BillCardDetails from "../components/BillCardDetails/BillCardDetails";
-// import BillDetails from "../components/BillDetails/BillDetails";
-// import PrivateRoutes from "./PrivateRoute/PrivateRoute";
+import BillDetails from "../components/BillDetails/BillDetails";
+import PrivateRoutes from "./PrivateRoute/PrivateRoute";
 
 export const router = createBrowserRouter([
     {
@@ -20,8 +20,8 @@ export const router = createBrowserRouter([
             },
             {
                 path: "/bills",
-                // element: <PrivateRoutes><Bills></Bills></PrivateRoutes>
-                Component: Bills,
+                element: <PrivateRoutes><Bills></Bills></PrivateRoutes>,
+                // Component: Bills,
                 hydrateFallbackElement: <div className="flex items-center justify-center h-100vh">
                     <span className="loading loading-bars loading-xl"></span>
                 </div>,
@@ -37,8 +37,8 @@ export const router = createBrowserRouter([
             },
             {
                 path: "/profile",
-                // element: <PrivateRoutes><Profile></Profile></PrivateRoutes>
-                Component: Profile
+                element: <PrivateRoutes><Profile></Profile></PrivateRoutes>
+                // Component: Profile
             },
             {
                 path: "/login",

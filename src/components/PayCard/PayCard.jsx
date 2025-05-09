@@ -1,10 +1,19 @@
-import React from 'react';
+import React, { useContext, useState } from 'react';
+import Swal from 'sweetalert2';
+import { AuthContext } from '../../contexts/AuthContext';
 
 const PayCard = ({ bill }) => {
+    const {currentBalance , setCurrentBalance} = useContext(AuthContext);
     const { bill_type, icon, organization, amount, date } = bill;
-
+    const [payment, setPayment] = useState(false);
     const handlePay = () =>{
-
+        setCurrentBalance(currentBalance - amount)
+        Swal.fire({
+                    title: "payment Successful",
+                    icon: "success",
+                    draggable: true,
+                  });
+        setPayment(true);
     }
 
     return (
@@ -39,6 +48,7 @@ const PayCard = ({ bill }) => {
                     </div>
                     <button 
                         onClick={handlePay}
+                        disabled={payment}
                         className="w-full btn btn-primary mt-6">
                         Pay Bill
                     </button>

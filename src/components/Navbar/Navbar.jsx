@@ -7,7 +7,7 @@ import Swal from 'sweetalert2';
 
 const Navbar = () => {
 
-    const { user, logOut } = useContext(AuthContext);
+    const { user, logOut, currentBalance } = useContext(AuthContext);
 
     const links = <>
         <li className="text-xl font-medium ">
@@ -90,7 +90,7 @@ const Navbar = () => {
                                     tabIndex={0}
                                     className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
                                     <Link to='/profile'>Profile</Link>
-                                    <li className='my-2'>Current balance: 10000 BDT</li>
+                                    <li className='my-2'>Current balance: {currentBalance} BDT</li>
                                     <button
                                         onClick={handleSignOut}
                                         className='btn btn-info text-white text-sm'>
