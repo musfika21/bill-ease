@@ -8,6 +8,7 @@ import Register from "../Pages/Register/Register";
 import BillCardDetails from "../components/BillCardDetails/BillCardDetails";
 import BillDetails from "../components/BillDetails/BillDetails";
 import PrivateRoutes from "./PrivateRoute/PrivateRoute";
+import ErrorPage from "../components/ErrorPage/ErrorPage";
 
 export const router = createBrowserRouter([
     {
@@ -49,8 +50,13 @@ export const router = createBrowserRouter([
                 Component: Register
             },
             {
-
+            path: "/*",
+            Component: ErrorPage
             }
         ]
-    }
+    },
+    {
+            path: "/*",
+            Component: ErrorPage
+        }
 ])
